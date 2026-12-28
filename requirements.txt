@@ -1,0 +1,6 @@
+# Bibliothèques du projet - Python 3.10 ou plus
+requests
+pandas>=2.0
+matplotlib
+sqlalchemy>=2.0
+pymysql
